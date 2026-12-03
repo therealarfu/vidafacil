@@ -1,0 +1,6 @@
+﻿Data;Descrição;Valor;Tipo;Natureza
+31/02/2026;Data inválida;50;Saída;Negócio
+01/03/2026;Sem tipo;120;;
+02/03/2026;Valor inválido;abc;Entrada;
+03/03/2026;Compra;-30;Saída;Pessoal
+;;;;

@@ -1,0 +1,5 @@
+﻿Data;Descrição;Valor;Tipo;Categoria;Natureza;Vencimento;Situação
+01/03/2026;Venda de hambúrgueres;480;Entrada;Vendas;Negócio;;Realizado
+02/03/2026;Compra de ingredientes;180;Saída;Materiais;Negócio;;Realizado
+03/03/2026;Compra pessoal;65;Saída;Alimentação;Pessoal;;Realizado
+05/03/2026;Vendas do dia;620;Entrada;Vendas;Negócio;;Realizado

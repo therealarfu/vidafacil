@@ -1,0 +1,20 @@
+﻿Data;Descrição;Valor;Tipo;Categoria;Natureza;Vencimento;Situação
+01/03/2026;Venda de hambúrgueres;480;Entrada;Vendas;Negócio;;Realizado
+02/03/2026;Compra de ingredientes;180;Saída;Materiais;Negócio;;Realizado
+03/03/2026;Compra pessoal;65;Saída;Alimentação;Pessoal;;Realizado
+05/03/2026;Vendas do dia;620;Entrada;Vendas;Negócio;;Realizado
+07/03/2026;Fornecedor de embalagens;120;Saída;Fornecedores;Negócio;;Realizado
+10/03/2026;Energia;95;Saída;Contas;Negócio;;Realizado
+12/03/2026;Transferência recebida;150;Entrada;Recebimentos;Não identificado;;Realizado
+15/03/2026;Vendas do dia;760;Entrada;Vendas;Negócio;;Realizado
+17/03/2026;Pagamento diverso;85;Saída;Não categorizado;Não identificado;;Realizado
+20/03/2026;Compra de ingredientes;240;Saída;Materiais;Negócio;;Realizado
+02/04/2026;Vendas de hambúrgueres;850;Entrada;Vendas;Negócio;;Realizado
+04/04/2026;Compra de ingredientes;320;Saída;Materiais;Negócio;;Realizado
+07/04/2026;Transporte;80;Saída;Transporte;Negócio;;Realizado
+09/04/2026;Almoço pessoal;55;Saída;Alimentação;Pessoal;;Realizado
+11/04/2026;Vendas do dia;940;Entrada;Vendas;Negócio;;Realizado
+15/04/2026;Internet;100;Saída;Contas;Negócio;;Realizado
+20/04/2026;Venda encomendada;580;Entrada;Vendas;Negócio;;Realizado
+25/04/2026;Compra de ingredientes;260;Saída;Materiais;Negócio;;Realizado
+26/04/2026;Reserva de embalagens;160;Saída;Fornecedores;Negócio;30/12/2026;Previsto

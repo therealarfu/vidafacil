@@ -31,6 +31,7 @@ Para demonstrar importação, use `exemplos/VidaFacil-demonstracao.xlsx` ou `.cs
 
 ## Funcionalidades
 
+- Cadastro manual em **Movimentações → Nova transação**, mesmo sem importar uma planilha. Novos registros são acrescentados à sessão e atualizam os cálculos; previstos ficam fora do saldo realizado.
 - Upload real por seleção ou arrastar e soltar, XLSX/XLS/CSV, limite de 10 MB e 10.000 registros por aba.
 - Seleção da aba e da linha de cabeçalho, detecção dos títulos e mapeamento manual.
 - Normalização de datas brasileiras/ISO/seriais Excel, valores brasileiros e decimais, negativos, crédito e débito separados.
@@ -42,7 +43,7 @@ Para demonstrar importação, use `exemplos/VidaFacil-demonstracao.xlsx` ou `.cs
 - Relatório determinístico com resumo, concentração de gastos, meses deficitários, pendências e compromissos explicitamente previstos.
 - PDF paginado com indicadores, gráficos e explicações; CSV organizado com proteção contra fórmulas; impressão com CSS próprio.
 - Interface responsiva e navegação em português.
-- Limpeza dos dados da sessão. Não utiliza localStorage, analytics ou serviços externos.
+- Limpeza das movimentações da sessão. Pins e dias favoritos usam armazenamento local do navegador; sem analytics ou serviços externos.
 
 ## Regras e limites
 
@@ -53,7 +54,11 @@ Para demonstrar importação, use `exemplos/VidaFacil-demonstracao.xlsx` ou `.cs
 - Quando não existe coluna de situação, registros passados são tratados como realizados. Vencimento futuro sem situação exige confirmação. Data futura é proposta como prevista. Confira sempre a revisão.
 - Apenas registros válidos e não excluídos podem seguir para o relatório. Previsto fica fora dos indicadores de realizado. O filtro de período usa a data do registro, inclusive para compromissos.
 - Fórmulas Excel usam o valor previamente calculado e salvo no arquivo; o app não recalcula fórmulas, executa macros ou interpreta imagens. Salve a planilha recalculada antes da importação.
-- Uma aba por análise. Importar outra planilha substitui a sessão atual; não há mesclagem automática, deduplicação ou histórico persistente entre visitas.
+- Uma aba por importação. Escolha **Adicionar a planilha** para acumular registros ou **Substituir os dados já existentes**, com confirmação antes da troca. Não há deduplicação automática: importar o mesmo arquivo duas vezes acrescenta seus registros novamente.
+- **Calendário** permite navegar por meses ou escolher uma data, consultar e editar registros antigos e cadastrar movimentações no dia selecionado. As movimentações usam os dados da sessão atual.
+- **Pins e favoritos**: uma anotação de até 3.000 caracteres por dia, para horários, clientes e lembretes, e uma estrela para favoritar a data. Os pins abrem o dia correspondente para edição. Notas e favoritos permanecem no mesmo navegador após recarregar a página; não há sincronização ou notificações. Apagar o texto e salvar remove a anotação; a estrela é independente. Limpar movimentações não remove os pins.
+- No celular, movimentações e registros do relatório aparecem em cartões, campos têm tamanho adequado para toque e o menu possui fechamento por toque fora. Layout conferido em larguras de 320, 360, 390, 430 e 768 pixels; isso não substitui testes físicos em Android/iOS, especialmente seleção de arquivos, teclado e downloads.
+- **Meu relatório** oferece períodos diário, semanal (segunda a domingo), mensal e anual a partir de uma data de referência, além do intervalo personalizado. Editar De/Até volta ao modo personalizado. Os mesmos filtros são aplicados aos totais e às exportações.
 - O relatório não faz previsões, diagnóstico financeiro nem apuração de lucro. Comparações mensais refletem apenas os dados disponíveis; não presume que um mês esteja completo.
 - O protótipo não implementa bot WhatsApp, captura de áudio/foto, integração bancária ou aconselhamento por IA. A apresentação prevê essas etapas, mas este frontend implementa a parte web solicitada: planilha, revisão, análise e exportação.
 - Fechar/recarregar a página remove os registros da memória. Exporte antes. Não substitui acompanhamento contábil profissional.
